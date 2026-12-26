@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260">
+<defs>
+  <linearGradient id="b" x2="1" y2="1"><stop stop-color="#292725"/><stop offset="1" stop-color="#873c2b"/></linearGradient>
+  <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e8d8c7" stroke-width=".6" opacity=".24"/></pattern>
+</defs>
+<rect width="560" height="260" fill="url(#b)"/><rect width="560" height="260" fill="url(#g)"/>
+<g font-family="monospace" font-size="9" fill="#e8d8c7"><text x="22" y="25" letter-spacing="2">AMIP / AUDIO PIPELINE</text><text x="538" y="25" text-anchor="end">LIVE SIGNAL</text></g>
+<rect x="36" y="47" width="332" height="166" rx="13" fill="#292725" stroke="#d6a78e"/>
+<path d="M36 75h332" stroke="#b76b4d"/><circle cx="53" cy="61" r="4" fill="#e8d8c7"/>
+<text x="65" y="65" font-family="monospace" font-size="10" fill="#e8d8c7">Meeting transcript</text>
+<path d="M55 129h18l4-6 5 14 5-29 6 42 6-33 6 19 6-9 6 4h12l5-14 5 28 6-46 6 58 6-40 6 27 6-13 6 6h15l5-9 5 19 6-34 6 46 6-32 6 20 6-9 6 3h13l5-10 5 19 6-30 6 41 6-27 6 15 6-7 6 2h12l5-6 5 12 6-19 6 26 6-16 6 7h15" fill="none" stroke="#e8d8c7" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M55 174h178m-178 12h230" stroke="#b76b4d" stroke-width="4" stroke-linecap="round"/>
+<path d="M368 129h22v-38h17m-17 38v37h17" stroke="#e8d8c7" fill="none" stroke-width="2"/>
+<g font-family="Arial,sans-serif" font-size="11" font-weight="bold">
+<rect x="407" y="60" width="119" height="57" rx="9" fill="#f8f5ee"/><text x="420" y="82" fill="#873c2b">Decisions</text><path d="M420 95h78" stroke="#d6a78e" stroke-width="4" stroke-linecap="round"/>
+<rect x="407" y="139" width="119" height="57" rx="9" fill="#e8d8c7"/><text x="420" y="161" fill="#873c2b">Action items</text><path d="M420 174h70" stroke="#b76b4d" stroke-width="4" stroke-linecap="round"/>
+</g>
+<text x="22" y="243" font-family="monospace" font-size="9" fill="#e8d8c7" letter-spacing="1">01 / MEETING INTELLIGENCE</text>
+</svg>
